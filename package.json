@@ -1,0 +1,51 @@
+{
+  "name": "@email-validation/strapi-plugin",
+  "version": "1.0.11",
+  "description": "Strapi 5 and 4 plugin: checks the email addresses saved into chosen attributes with email-validation.org, in a Document Service middleware (Strapi 5) or a lifecycle hook (Strapi 4).",
+  "keywords": [
+    "strapi",
+    "strapi-plugin",
+    "email",
+    "email-validation",
+    "email-verification"
+  ],
+  "homepage": "https://email-validation.org/",
+  "author": "Email Validation LLC <support@email-validation.org>",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "./strapi-server.js",
+  "exports": {
+    "./strapi-server": "./strapi-server.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "strapi-server.js",
+    "server",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "strapi": {
+    "kind": "plugin",
+    "name": "email-validation-org",
+    "displayName": "email-validation.org",
+    "description": "Checks email addresses on create and update with the email-validation.org API."
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "@strapi/strapi": "^4.26.2 || ^5.67.0",
+    "@strapi/utils": "^4.26.2 || ^5.67.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/email-validation-dev/email-validation-strapi.git"
+  },
+  "bugs": {
+    "email": "support@email-validation.org"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
