@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.0.12] - 2026-12-31
+
+- Security fixes. Please update to 1.0.12.
+
 ## [1.0.11] - 2026-12-28
 
 - Comments only. No change in behaviour.

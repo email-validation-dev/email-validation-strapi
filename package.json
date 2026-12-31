@@ -1,6 +1,6 @@
 {
   "name": "@email-validation/strapi-plugin",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "description": "Strapi 5 and 4 plugin: checks the email addresses saved into chosen attributes with email-validation.org, in a Document Service middleware (Strapi 5) or a lifecycle hook (Strapi 4).",
   "keywords": [
     "strapi",
@@ -9,7 +9,7 @@
     "email-validation",
     "email-verification"
   ],
-  "homepage": "https://email-validation.org/",
+  "homepage": "https://email-validation.org/docs/guides/strapi/",
   "author": "Email Validation LLC <support@email-validation.org>",
   "license": "MIT",
   "type": "commonjs",

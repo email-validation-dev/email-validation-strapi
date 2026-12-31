@@ -68,6 +68,16 @@ function sharesKey(text, key) {
 }
 
 /**
+ * True when `text` quotes the request: the key, or an address (an `@`, or the `%40` a URL has for it).
+ * @param {string} text
+ * @param {string} key
+ * @returns {boolean}
+ */
+function quotesRequest(text, key) {
+  return text.includes('@') || text.includes('%40') || sharesKey(text, key);
+}
+
+/**
  * A copy of a value without any string or name that holds a run of the key (dropped from objects and arrays).
  * @param {unknown} value
  * @param {string} key
@@ -204,8 +214,8 @@ function fromAnswer(response, text, now, key) {
     const e = /** @type {Record<string, unknown>} */ (error);
     if (typeof e.code === 'string' && ERROR_CODES.includes(e.code)) {
       code = e.code;
-      // never a message that quotes the key (a broken or hostile proxy in front of our API)
-      message = typeof e.message === 'string' && !sharesKey(e.message, key) ? e.message : e.code;
+      // never a message that quotes the key or an address (a broken or hostile proxy in front of our API)
+      message = typeof e.message === 'string' && !quotesRequest(e.message, key) ? e.message : e.code;
     }
     if (typeof e.request_id === 'string') fromEnvelope = e.request_id;
   }

@@ -1,7 +1,7 @@
 'use strict';
 // The API facts this plugin needs.
 
-const VERSION = '1.0.11';
+const VERSION = '1.0.12';
 const PLUGIN_ID = 'email-validation-org';
 const USER_AGENT = `email-validation-strapi/${VERSION}`;
 
